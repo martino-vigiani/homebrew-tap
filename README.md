@@ -16,7 +16,7 @@ tiny demo
 
 ## Contents
 
-| Formula | Version in this checkout | Platforms |
+| Formula | Version | Platforms |
 |---|---|---|
 | [tiny](Formula/tiny.rb) | 0.4.0 | macOS and Linux, ARM64 and x86-64 |
 
@@ -24,11 +24,15 @@ The formula downloads archives from tiny's GitHub releases and checks their SHA-
 
 ## Maintenance
 
-The release updater lives in [tiny/scripts/update-tap.sh](https://github.com/martino-vigiani/tiny/blob/main/scripts/update-tap.sh). After updating the formula, check it with:
+The release updater lives in [tiny/scripts/update-tap.sh](https://github.com/martino-vigiani/tiny/blob/main/scripts/update-tap.sh). After updating the formula, check it with the commands below. `brew test` needs the formula installed.
 
 ```sh
+brew update
 brew audit --strict martino-vigiani/tap/tiny
+brew install martino-vigiani/tap/tiny
 brew test martino-vigiani/tap/tiny
 ```
 
-tiny is licensed under [MIT](https://github.com/martino-vigiani/tiny/blob/main/LICENSE).
+## Licence
+
+This tap is under the [MIT License](LICENSE). So is [tiny](https://github.com/martino-vigiani/tiny/blob/main/LICENSE).
